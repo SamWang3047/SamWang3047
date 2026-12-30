@@ -1,23 +1,30 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Hi%20👋%20I'm%20Sam&fontSize=62&fontAlignY=36&fontColor=fff" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I'm Sam. Building practical software across AI, backend and infrastructure."></picture>
 
-  ### Building practical software across AI, backend, and infrastructure
+<p align="center"><a href="mailto:zhiyuansamwang@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/zhiyuan-wang-250119256/">LinkedIn</a></p>
 
-  <!-- [![Profile Views](https://komarev.com/ghpvc/?username=aldoeliacim&label=Profile%20views&color=0e75b6&style=for-the-badge)](https://github.com/aldoeliacim)
-  [![Followers](https://img.shields.io/github/followers/aldoeliacim?label=Followers&style=for-the-badge&color=blue)](https://github.com/aldoeliacim?tab=followers) -->
-</div>
+## AI-native development
 
-## About
+I build with a small team of AI agents. A strong model plans and reviews, cheaper models handle the reading and most of the coding, and I decide what ships.
 
-- Email: [zhiyuansamwang@gmail.com](mailto:zhiyuansamwang@gmail.com)
-- LinkedIn: [linkedin.com/in/zhiyuan-wang](https://www.linkedin.com/in/zhiyuan-wang-250119256/)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg"><img src="assets/workflow-light.svg" width="100%" alt="Workflow: a spec leads to a plan by the strongest model, which splits the work into explore, build and interface tasks for other models. The result is reviewed against the spec, then shipped. Lessons go back into the project rules."></picture>
 
-## Featured Projects
-- [Manual Chatbot](https://github.com/SamWang3047/ManualChatbot): AI chatbot about uploaded file.
-- [Melbourne-Housing-Price-Predictor](https://github.com/SamWang3047/Melbourne-Housing-Price-Predictor): Forecasting quarterly median house prices across Melbourne
-- [Local Whisper Studio](https://github.com/SamWang3047/Local-Translation---Transcription-Based-on-Whisper): A clean, local-first web UI for faster-whisper.
-- [EMarket](https://github.com/SamWang3047/EMarket): An ecommerce showcase project
+- **Spec first.** Agents work from a written spec that includes the checks the result has to pass.
+- **A model for each job.** Exploring a codebase burns the most tokens and needs the least reasoning, so it goes to a low-cost model. The expensive one is kept for architecture and hard bugs.
+- **Independent review.** A read-only reviewer compares each diff with the spec and returns either a pass or a list of specific fixes.
+- **Rules that improve.** After each big piece of work I update the project rules, so the next one starts from a better setup.
 
-## Core Stack
+## Featured project
 
-`Python` `Java` `Node.js` `TensorFlow` `PyTorch` `Linux` `Nginx`
+<a href="https://github.com/SamWang3047/litedesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/litedesk-dark.svg"><img src="assets/litedesk-light.svg" width="100%" alt="LiteDesk: three people in browser windows share one Windows desktop, each with their own coloured cursor, over direct encrypted connections."></picture></a>
+
+[LiteDesk](https://github.com/SamWang3047/litedesk) lets you control a Windows PC from a browser tab. The host runs a single 13 MB exe, and the other side installs nothing.
+
+- **Private.** Video and input travel over WebRTC, directly between the two machines whenever the network allows it. The signalling server only passes signed handshakes and can't read the session.
+- **Fast.** Capture, colour conversion and H.264 encoding all stay on the GPU. In my local test at 1440p it held 58 to 60 fps.
+- **Shared.** Up to five people can join at once, each with their own coloured cursor, plus voice chat and a synced clipboard. The host approves every connection by default.
+
+Built with Go, C, WebRTC and Cloudflare Workers.
+
+## Stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Agents: Claude Code, OpenCode, MCP. AI: Python, PyTorch, TensorFlow. Backend: Java, Spring Boot, Go, Node.js, Postgres. Web: TypeScript, React, Next.js. Infra: Linux, Nginx, Docker, AWS, Cloudflare."></picture>
